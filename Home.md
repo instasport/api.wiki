@@ -24,18 +24,18 @@
 
 Возвращается
 
-> slug: идентификатор клуба в системе (часть URL)
-> title: название клуба
-> title_short: короткое название клуба
-> description: описание клуба
-> description_html: описание клуба в HTML или просто текст
-> image: ссылка на обложку клуба (изображение)
-> activity: список направлений тренировок, которые бывают в клубе
-> manager: список администраторов клуба
-> city: город, где находится клуб
-> address: адрес клуба
-> point_lat, point_lon: координаты клуба
-> primary_color:
-> primary_text_color:
-> secondary_color:
-> secondary_text_color:
+* slug: идентификатор клуба в системе (часть URL)
+* title: название клуба
+* title_short: короткое название клуба
+* description: описание клуба
+* description_html: описание клуба в HTML или просто текст
+* image: ссылка на обложку клуба (изображение)
+* activity: список направлений тренировок, которые бывают в клубе
+* manager: список администраторов клуба
+* city: город, где находится клуб
+* address: адрес клуба
+* point_lat, point_lon: координаты клуба
+* primary_color:
+* primary_text_color:
+* secondary_color:
+* secondary_text_color:
