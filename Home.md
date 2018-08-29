@@ -34,3 +34,5 @@
 [GET /hall/](hall)
 
 [GET /card/](card)
+
+[GET /event/](event)
