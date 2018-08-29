@@ -36,3 +36,5 @@
 [GET /card/](card)
 
 [GET /event/](event)
+
+[GET /events/](events)
