@@ -38,3 +38,5 @@
 [GET /event/](event)
 
 [GET /events/](events)
+
+[GET /eventtemplate/](eventtemplate)
