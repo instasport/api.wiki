@@ -31,4 +31,10 @@
 
 ## Пример использования
 
+Получение списка тренировок
+
 `GET https://instasport.co/club/romashka/api/v1/event/?startdate=2018-08-01&enddate=2018-08-31`
+
+Информация о тренировке №1
+
+`GET https://instasport.co/club/romashka/api/v1/event/1/`
