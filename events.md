@@ -22,4 +22,4 @@
 
 ## Пример использования
 
-GET https://instasport.co/club/romashka/api/v1/event/?id=1001,1002,1003
+`GET https://instasport.co/club/romashka/api/v1/event/?id=1001,1002,1003`
