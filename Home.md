@@ -30,3 +30,5 @@
 [GET /info/](info)
 
 [GET /hall/](hall)
+
+[GET /card/](card)
