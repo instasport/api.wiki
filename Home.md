@@ -57,14 +57,14 @@
 
 [POST /email/signup/](Email-Signup)
 
-[POST /email/verify/](email_verify)
+[POST /email/verify/](Email-Verify)
 
-[POST /email/login/](email_signup)
+[POST /email/login/](Email-Login)
 
 ### Регистрация нового пользователя с помощью SMS
 
-[POST /phone/signup/](phone_signup)
+[POST /phone/signup/](Phone-Signup)
 
-[POST /phone/verify/](phone_verify)
+[POST /phone/verify/](Phone-Verify)
 
-[POST /phone/login/](phone_signup)
+[POST /phone/login/](Phone-Login)
