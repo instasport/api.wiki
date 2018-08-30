@@ -56,11 +56,15 @@
 ## Регистрация нового пользователя по email
 
 [POST /email/signup/](email_signup)
+
 [POST /email/verify/](email_verify)
+
 [POST /email/login/](email_signup)
 
 ## Регистрация нового пользователя с помощью SMS
 
 [POST /phone/signup/](phone_signup)
+
 [POST /phone/verify/](phone_verify)
+
 [POST /phone/login/](phone_signup)
