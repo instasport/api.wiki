@@ -27,7 +27,7 @@
 
 ## Пример использования
 
-Получение списка посещений
+Создание посещения
 
 `POST https://instasport.co/club/romashka/api/v1/visit/`
 
