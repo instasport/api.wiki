@@ -97,6 +97,6 @@
 
 [POST /client/card/](Card-Create) - создание абонемента (не авторизованного) 
 
-[PUT /client/card/](Card-Update) - активация абонемента  
+[PUT /client/card/](Card-Update) - активация/деактивация абонемента  
 
 [DELETE /client/card/](Card-Delete) - отмена запроса на абонемент, пока он не авторизован
