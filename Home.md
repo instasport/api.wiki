@@ -55,7 +55,7 @@
 
 ### Регистрация нового пользователя по email
 
-[POST /email/signup/](email_signup)
+[POST /email/signup/](Email-Signup)
 
 [POST /email/verify/](email_verify)
 
