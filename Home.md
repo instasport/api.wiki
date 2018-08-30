@@ -85,6 +85,6 @@
 
 [POST /client/visit/](Visit-Create) - запись на тренировку
 
-[PUT /client/visit/](Visit-Update) - изменение записи на тренировку
+[PUT /client/visit/](Visit-Update) - оплата посещения с абонемента или внутреннего счета
 
 [DELETE /client/visit/](Visit-Delete) - отмена записи на тренировку
