@@ -89,6 +89,10 @@
 
 [POST /client/visit/](Visit-Create) - запись на тренировку
 
+[POST /client/pay/visit/card/](Visit-Pay-Card) - оплата тренировки с абонемента
+
+[POST /client/pay/visit/account/](Visit-Pay-Account) - оплата тренировки со счета
+
 [DELETE /client/visit/](Visit-Delete) - отмена записи на тренировку
 
 ## Абонементы
