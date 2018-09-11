@@ -89,8 +89,6 @@
 
 [POST /client/visit/](Visit-Create) - запись на тренировку
 
-[PUT /client/visit/](Visit-Update) - оплата посещения с абонемента или внутреннего счета
-
 [DELETE /client/visit/](Visit-Delete) - отмена записи на тренировку
 
 ## Абонементы
@@ -101,6 +99,6 @@
 
 [POST /client/card/](Card-Create) - создание абонемента (не авторизованного) 
 
-[PUT /client/card/](Card-Update) - активация/деактивация абонемента  
+[PUT /client/card/](Card-Update) - активация абонемента  
 
 [DELETE /client/card/](Card-Delete) - отмена запроса на абонемент, пока он не авторизован
