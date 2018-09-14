@@ -15,8 +15,6 @@
 
 `<form method="post" action="https://www.liqpay.com/api/checkout/" accept-charset="utf-8">`
 
-  `<div class="modal-window v3">`
-
   `<input type="hidden" name="data" value="{{data}}"/>`
 
   `<input type="hidden" name="signature" value="{{signature}}"/>`
