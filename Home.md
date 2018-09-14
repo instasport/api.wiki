@@ -93,6 +93,8 @@
 
 [POST /client/pay/visit/account/](Visit-Pay-Account) - оплата тренировки со счета
 
+[POST /client/pay/visit/liqpay/](Visit-Pay-Liqpay) - оплата тренировки кредитной картой
+
 [DELETE /client/visit/](Visit-Delete) - отмена записи на тренировку
 
 ## Абонементы
