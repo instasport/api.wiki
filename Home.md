@@ -105,6 +105,8 @@
 
 [POST /client/card/](Card-Create) - создание абонемента (не авторизованного) 
 
+[POST /client/pay/card/liqpay/](Card-Pay-Liqpay) - оплата абонемента кредитной картой 
+
 [PUT /client/card/](Card-Update) - активация абонемента  
 
 [DELETE /client/card/](Card-Delete) - отмена запроса на абонемент, пока он не авторизован
