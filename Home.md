@@ -63,6 +63,9 @@
 
 [POST /email/login/](Email-Login)
 
+[POST /email/reset/](Email-Reset)
+
+
 ### Регистрация нового пользователя с помощью SMS
 
 [POST /phone/signup/](Phone-Signup)
