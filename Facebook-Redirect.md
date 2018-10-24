@@ -13,11 +13,10 @@
 
 ### Пример
 
-Параметр **next**
+Параметр **next** в функции [Facebook Init](Facebook-Init)
 
 `https://romashka.com/redirect`
 
-Редирект на адрес:
+После нажатия на кнопку на сайте, в случае успешной авторизации происходит редирект на адрес:
 
 `https://romashka.com/redirect?first_name=Romashka&last_name=Romashkina&email=anna%40romashka.com&token=123456789012345`
-
