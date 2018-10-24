@@ -13,5 +13,11 @@
 
 ### Пример
 
+Параметр **next**
+
+`https://romashka.com/redirect`
+
+Редирект на адрес:
+
 `https://romashka.com/redirect?first_name=Romashka&last_name=Romashkina&email=anna%40romashka.com&token=123456789012345`
 
