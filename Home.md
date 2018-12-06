@@ -120,6 +120,10 @@
 
 [PUT /client/card/](Card-Update) - активация абонемента  
 
+[PUT /client/hold/card/](Card-Hold) - заморозка абонемента  
+
+[PUT /client/unhold/card/](Card-Unhold) - разморозка абонемента  
+
 [DELETE /client/card/](Card-Delete) - отмена запроса на абонемент, пока он не авторизован
 
 # Обработка ошибок
