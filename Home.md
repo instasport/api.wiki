@@ -118,8 +118,6 @@
 
 [POST /client/pay/card/liqpay/](Card-Pay-Liqpay) - оплата абонемента кредитной картой 
 
-[PUT /client/card/](Card-Update) - активация абонемента  
-
 [PUT /client/hold/card/](Card-Hold) - заморозка абонемента  
 
 [PUT /client/unhold/card/](Card-Unhold) - разморозка абонемента  
