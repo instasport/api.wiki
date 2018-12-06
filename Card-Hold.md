@@ -32,4 +32,4 @@
 
 `PUT https://instasport.co/club/romashka/api/v1/client/hold/card/1/`
 
-Параметры передаются в теле запроса (form-data)
+Параметры авторизации передаются в теле запроса (form-data)
