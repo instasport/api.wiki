@@ -13,7 +13,7 @@
 
 ## Кнопка на сайте
 
-`<form method="post" action="https://www.liqpay.com/api/checkout/" accept-charset="utf-8">`
+`<form method="post" action="https://www.liqpay.ua/api/checkout/" accept-charset="utf-8">`
 
   `<input type="hidden" name="data" value="{{data}}"/>`
 
