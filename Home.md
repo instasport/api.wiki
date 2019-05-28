@@ -98,7 +98,7 @@
 
 [GET /client/visit/](Visit-List) - просмотр тренировок, на которые клиент уже записан
 
-[POST /client/visit/](Visit-Create) - запись на тренировку
+[POST /client/create/visit/](Visit-Create) - запись на тренировку
 
 [POST /client/pay/visit/card/](Visit-Pay-Card) - оплата тренировки с абонемента
 
