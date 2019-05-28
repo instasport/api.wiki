@@ -5,6 +5,7 @@
 ## Обязательный входной параметр
 
 * **event** - цифровой идентификатор тренировки
+* **origin** - для вебсайта всегда 3
 
 ## Функция возвращает созданное посещение
 
@@ -29,6 +30,6 @@
 
 Создание посещения
 
-`POST https://instasport.co/club/romashka/api/v1/visit/`
+`POST https://instasport.co/club/romashka/api/v1/create/visit/`
 
-Параметр передается в теле запроса (form-data)
+Параметры передается в теле запроса (form-data)
