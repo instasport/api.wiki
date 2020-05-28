@@ -96,13 +96,13 @@
 
 [GET /client/profile/](Client-Profile)
 
-[POST /client/phone/update/](Client-Profile)
+[POST /client/phone/update/](Client-Phone)
 
-[POST /client/phone/verify/](Client-Profile)
+[POST /client/phone/verify/](Client-Phone)
 
-[POST /client/email/update/](Client-Profile)
+[POST /client/email/update/](Client-Email)
 
-[POST /client/email/merge/](Client-Profile)
+[POST /client/email/merge/](Client-Email)
 
 ## Тренировки
 
