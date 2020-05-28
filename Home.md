@@ -96,6 +96,14 @@
 
 [GET /client/profile/](Client-Profile)
 
+[POST /client/phone/update/](Client-Profile)
+
+[POST /client/phone/verify/](Client-Profile)
+
+[POST /client/email/update/](Client-Profile)
+
+[POST /client/email/merge/](Client-Profile)
+
 ## Тренировки
 
 Функции для записи на тренировки, отмены, просмотра тренировок, на которые клиент уже записан.
